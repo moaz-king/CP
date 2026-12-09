@@ -5,7 +5,7 @@ struct Matrix {
 
   Matrix() = default;
   Matrix(int r, int c, T init = T{}) : rows(r), cols(c), mat(r * c, init) {}
-  Matrix(initializer_list<initializer_list<T>> list) : rows(list.size()), cols(list.size() ? list.begin()->size() : 0) {
+  Matrix(vector<vector<T>> list) : rows(list.size()), cols(list.size() ? list.begin()->size() : 0) {
     mat.reserve(rows * cols);
     for (const auto& row : list) {
       if (row.size() != cols) {
