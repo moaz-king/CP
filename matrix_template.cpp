@@ -118,11 +118,9 @@ struct Matrix {
 
   friend ostream& operator<<(ostream& os, const Matrix& m) {
     for (int i = 0; i < m.rows; ++i) {
-      os << "[ ";
       for (int j = 0; j < m.cols; ++j) {
-        os << m(i, j) << ' ';
+        os << m(i, j) << " \n"[j == m.cols - 1];
       }
-      os << "]\n";
     }
     return os;
   }
