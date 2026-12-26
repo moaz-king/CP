@@ -28,7 +28,6 @@ struct BIT {
     return query(r) - query(l - 1);
   }
 
-  // BIT must be monotonic.
   int lower_bound(T x) {
     int pos = 0;
     T sum = 0;
