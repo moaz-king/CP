@@ -2,9 +2,9 @@ struct CoordinateCompression {
   const int inf = 1e9;
   vector<int> a;
 
-  CoordinateCompression(vector<int> &a) {
+  CoordinateCompression(vector<int> &A) {
     a.push_back(-inf);
-    for (int x : a) {
+    for (auto x : A) {
       a.push_back(x);
     }
     sort(a.begin(), a.end());
